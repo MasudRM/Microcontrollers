@@ -1,5 +1,5 @@
 # Description
-This is a collection of my microcontroller programming and interfacing. For my interest in electronics and requirement in my profession over the year I have learned programming various Microcontrollers. The learning journey and their basic course materials are included here.
+This is a collection of my microcontroller programming and interfacing journey. For my interest in electronics and requirement in my profession over the year I have learned programming various Microcontrollers. The learning phases and their basic course materials are included here including simple experiments.
 
 
 ## AVR
@@ -24,4 +24,4 @@ Venue: BUET
 
 
 
-## Python  
+## Raspberry Pi
